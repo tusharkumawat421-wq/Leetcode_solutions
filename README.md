@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1174-immediate-food-delivery-ii](https://github.com/tusharkumawat421-wq/Leetcode_solutions/tree/master/1174-immediate-food-delivery-ii) |
 | [1179-reformat-department-table](https://github.com/tusharkumawat421-wq/Leetcode_solutions/tree/master/1179-reformat-department-table) |
 | [1193-monthly-transactions-i](https://github.com/tusharkumawat421-wq/Leetcode_solutions/tree/master/1193-monthly-transactions-i) |
+| [1204-last-person-to-fit-in-the-bus](https://github.com/tusharkumawat421-wq/Leetcode_solutions/tree/master/1204-last-person-to-fit-in-the-bus) |
 | [1211-queries-quality-and-percentage](https://github.com/tusharkumawat421-wq/Leetcode_solutions/tree/master/1211-queries-quality-and-percentage) |
 | [1251-average-selling-price](https://github.com/tusharkumawat421-wq/Leetcode_solutions/tree/master/1251-average-selling-price) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/tusharkumawat421-wq/Leetcode_solutions/tree/master/1327-list-the-products-ordered-in-a-period) |
